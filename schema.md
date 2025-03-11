@@ -33,3 +33,16 @@ It stores an object indexing the pages.
 ]
 ```
 
+# Extending the backend
+
+```
+/pages/uuid1.md
+/pages/uuid2.md
+/pages/uuid3.md
+/index.json
+/media.json
+/tags.json
+/authors.json
+/resources/images/uuid4.jpg
+/resources/video/uuid5.avi
+```
